@@ -1,0 +1,9 @@
+# Query: layout/layout
+# ContextLines: 1
+
+1 result - 1 file
+
+src\App.tsx:
+  2  import { BrowserRouter, Routes, Route } from 'react-router-dom';
+  3: import { Layout } from './components/layout/Layout';
+  4  import { Dashboard } from './pages/Dashboard';
