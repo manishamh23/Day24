@@ -1,4 +1,4 @@
-# Day 24: Time Intelligence MVP
+# Day 24: Time Intelligence & Productivity Platform
 
 **Plan. Track. Understand.**
 
